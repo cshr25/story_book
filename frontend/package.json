@@ -1,0 +1,62 @@
+{
+  "name": "fairy-tale-generator",
+  "version": "1.0.0",
+  "description": "AI-powered children's fairy tale generator with beautiful illustrations",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.{ts,tsx}\"",
+    "clean": "rm -rf dist node_modules/.vite",
+    "deploy": "npm run build && npm run preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.56.0",
+    "lucide-react": "^0.364.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.22.3"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@typescript-eslint/eslint-plugin": "^7.13.1",
+    "@typescript-eslint/parser": "^7.13.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-refresh": "^0.4.7",
+    "postcss": "^8.4.39",
+    "prettier": "^3.3.2",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.2.2",
+    "vite": "^5.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "keywords": [
+    "fairy-tales",
+    "children",
+    "ai",
+    "story-generator",
+    "illustrations",
+    "react",
+    "typescript"
+  ],
+  "author": "MiniMax Agent",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/fairy-tale-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/fairy-tale-generator/issues"
+  },
+  "homepage": "https://your-domain.com"
+}
